@@ -252,13 +252,13 @@ export default function HeatPumpCalculator() {
                 <dd className="mt-1 text-3xl font-black text-[#047857]">
                   Up to EUR {estimate.totalGrant.toLocaleString('en-IE')}
                 </dd>
-                <p className="mt-1 text-xs text-[#334155]">
+                <dd className="mt-1 text-xs text-[#334155]">
                   EUR {estimate.heatPumpGrant.toLocaleString('en-IE')} Heat Pump
                   {includeSolar
                     ? ` + EUR ${estimate.solarGrant.toLocaleString('en-IE')} Solar PV`
                     : ''}{' '}
                   subject to SEAI Technical Assessment.
-                </p>
+                </dd>
               </div>
 
               <div className="border-2 border-slate-300 bg-white p-4">
@@ -268,9 +268,9 @@ export default function HeatPumpCalculator() {
                 <dd className="mt-1 text-2xl font-extrabold text-[#1E293B]">
                   ~EUR {estimate.indicativeAnnualDiff.toLocaleString('en-IE')} / yr [DEMO]
                 </dd>
-                <p className="mt-1 text-xs text-[#334155]">
+                <dd className="mt-1 text-xs text-[#334155]">
                   {estimate.hliNote}. Final figures require an on-site heat loss calculation and tariff review.
-                </p>
+                </dd>
               </div>
             </dl>
           </div>
